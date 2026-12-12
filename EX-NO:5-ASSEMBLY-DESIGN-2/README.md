@@ -16,9 +16,9 @@ Position the drive pin relative to the Geneva wheel slot and constrain coplanar 
 Rotate or inspect the assembly in the viewport to check alignment and clearance between components.
 
 Outcome:
-https://drive.google.com/file/d/1Bpy0pIoj53ieb8MawBQmNS8ujhmyN2MW/view?usp=drivesdk
+https://drive.google.com/file/d/1AtqVbMXLIX4RoI2A7RUW0fhDd4j_6mKs/view?usp=drivesdk 
 
-<img width="1600" height="900" alt="2f58e3b9-f171-4bec-a96e-c1772be29be0" src="https://github.com/user-attachments/assets/5a897ed5-2bff-46e0-ab13-26015fa6d305" />
+<img width="1600" height="900" alt="95f5dcd5-df6e-4e44-bd1e-d90d8c605c08" src="https://github.com/user-attachments/assets/551f9696-e8a6-47f3-bca2-c7ed331bbbd0" />
 
 Result:
 
